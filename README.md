@@ -1,3 +1,5 @@
+# 🚀 Space Scutum TODO Manager
+
 Professional TODO application with advanced features including API integration, pagination, CRUD operations, and state management through Local Storage.
 
 ## 📋 Project Overview
@@ -59,7 +61,8 @@ space-scutum-todo-challenge/
 ├── .gitignore
 ├── package.json
 └── README.md
-🚀 Installation and Setup
+
+# 🚀 Installation and Setup
 Prerequisites
 
 Node.js: v14.0.0 or higher (tested on v22.20)
