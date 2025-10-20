@@ -2,42 +2,54 @@
 
 Professional TODO application with advanced features including API integration, pagination, CRUD operations, and state management through Local Storage.
 
+---
+
 ## 📋 Project Overview
 
-This project was developed as a test assignment for a React Developer position at Space Scutum. The application demonstrates modern React development practices, clean code architecture, and user-friendly interface design.
+This project was developed as a **test assignment for a React Developer position at Space Scutum**.  
+The application demonstrates **modern React development practices**, **clean code architecture**, and a **user-friendly interface**.
+
+---
 
 ## ✨ Key Features
 
-### Core Functionality
-- ✅ **CRUD Operations**: Create, Read, Update, and Delete tasks
-- ✅ **API Integration**: Fetches initial data from JSONPlaceholder API
-- ✅ **Pagination**: Navigate through tasks with customizable items per page (10 items)
-- ✅ **State Persistence**: Automatic saving to Local Storage
-- ✅ **Real-time Statistics**: Track total, active, and completed tasks
+### 🧩 Core Functionality
+- ✅ **CRUD Operations** — Create, Read, Update, and Delete tasks  
+- ✅ **API Integration** — Fetches initial data from JSONPlaceholder API  
+- ✅ **Pagination** — Navigate through tasks with 10 items per page  
+- ✅ **State Persistence** — Saves tasks automatically to Local Storage  
+- ✅ **Real-time Statistics** — Displays total, active, and completed tasks  
 
-### User Experience
-- 🎨 **Modern Design**: Clean, gradient-based UI with smooth animations
-- 📱 **Responsive Layout**: Optimized for desktop, tablet, and mobile devices
-- ⚡ **Performance**: Efficient state management and optimized rendering
-- 🔄 **Data Refresh**: Reload tasks from API with a single click
-- 🗑️ **Bulk Actions**: Clear all tasks at once
+### 🎨 User Experience
+- 🧭 **Modern Design** — Gradient-based UI with subtle animations  
+- 📱 **Responsive Layout** — Works perfectly on mobile and desktop  
+- ⚡ **Optimized Performance** — Lightweight rendering and state updates  
+- 🔄 **Data Refresh** — Reload tasks from the API with one click  
+- 🗑️ **Bulk Actions** — Remove all tasks at once  
 
-### Technical Highlights
-- 🏗️ **Component Architecture**: Modular, reusable React components
-- 💾 **Local Storage**: Persistent state across browser sessions
-- 🌐 **API Communication**: Axios-based HTTP requests
-- 🎯 **Error Handling**: Graceful error management and user feedback
-- 📦 **Clean Code**: Well-documented, maintainable codebase
+### 💡 Technical Highlights
+- 🧱 **Component Architecture** — Modular and reusable React components  
+- 💾 **Local Storage** — Data persistence between sessions  
+- 🌐 **Axios API Layer** — Clean HTTP client integration  
+- 🧯 **Error Handling** — Graceful error feedback to user  
+- 🧹 **Clean Code** — Well-documented, readable codebase  
+
+---
 
 ## 🛠️ Technology Stack
 
-- **React** 18.x - UI library
-- **Axios** - HTTP client for API requests
-- **Lucide React** - Modern icon system
-- **CSS3** - Custom styling with gradients and animations
-- **JSONPlaceholder** - Mock REST API for testing
+| Technology | Purpose |
+|-------------|----------|
+| **React 18.x** | UI library |
+| **Axios** | API communication |
+| **Lucide React** | Icon set |
+| **CSS3** | Custom animations and styling |
+| **JSONPlaceholder** | Mock REST API |
+
+---
 
 ## 📦 Project Structure
+
 ```
 space-scutum-todo-challenge/
 ├── public/
@@ -61,152 +73,170 @@ space-scutum-todo-challenge/
 ├── .gitignore
 ├── package.json
 └── README.md
-
-# 🚀 Installation and Setup
-Prerequisites
-
-Node.js: v14.0.0 or higher (tested on v22.20)
-npm: v6.0.0 or higher
-Git: For version control
-
-Step 1: Clone the Repository
-bashgit clone <your-repository-url>
-cd space-scutum-todo-challenge
-Step 2: Install Dependencies
-bashnpm install
-This will install all required packages including:
-
-react
-react-dom
-axios
-lucide-react
-other dependencies from package.json
-
-Step 3: Start Development Server
-bashnpm start
-The application will automatically open in your default browser at http://localhost:3000
-Step 4: Build for Production (Optional)
-bashnpm run build
-Creates an optimized production build in the build/ folder.
-💡 How to Use
-Adding a Task
-
-Type your task in the input field
-Click "Add Task" button or press Enter
-Task appears at the top of the list
-
-Editing a Task
-
-Click the pencil icon (✏️) on any task
-Modify the text in the edit field
-Click the checkmark (✓) to save or X to cancel
-
-Completing a Task
-
-Click the checkbox next to the task
-Task will be marked with strikethrough
-Statistics update automatically
-
-Deleting a Task
-
-Click the trash icon (🗑️) on the task
-Confirm deletion in the popup
-Task is removed from the list
-
-Navigation
-
-Use pagination controls at the bottom to navigate between pages
-Jump to first/last page with double chevron buttons
-See current page and total pages in the info section
-
-Additional Actions
-
-Refresh: Reload all tasks from the API (loses local changes)
-Clear All: Delete all tasks from the list (with confirmation)
-
-🔧 Configuration
-Pagination Settings
-To change items per page, modify the constant in src/App.js:
-javascriptconst ITEMS_PER_PAGE = 10; // Change this value
-API Endpoint
-To use a different API, update src/services/api.js:
-javascriptconst API_BASE_URL = 'https://your-api-endpoint.com';
-Local Storage Key
-To change the storage key, edit src/utils/localStorage.js:
-javascriptconst STORAGE_KEY = 'your_custom_key';
 ```
-
-## 🎨 Design Philosophy
-
-The application follows modern web design principles:
-
-- **Gradient Background**: Purple-blue gradient for visual appeal
-- **Card-based Layout**: Clean white container with shadow depth
-- **Color Coding**: Intuitive color scheme (green for complete, red for delete, yellow for edit)
-- **Smooth Transitions**: All interactions have smooth animations
-- **Accessibility**: Proper ARIA labels and keyboard navigation support
-
-## 📱 Responsive Design
-
-The application is fully responsive and tested on:
-- 📱 Mobile devices (320px and up)
-- 📱 Tablets (768px and up)
-- 💻 Desktops (1024px and up)
-- 🖥️ Large screens (1440px and up)
-
-## 🐛 Known Limitations
-
-- JSONPlaceholder API is a mock API, so actual POST/PUT/DELETE requests don't persist on the server
-- Local changes are saved only in browser's Local Storage
-- Clearing browser data will reset all tasks to API defaults
-
-## 🧪 Testing
-
-### Manual Testing Checklist
-- [ ] Add a new task
-- [ ] Edit an existing task
-- [ ] Delete a task
-- [ ] Toggle task completion status
-- [ ] Navigate between pages
-- [ ] Refresh data from API
-- [ ] Clear all tasks
-- [ ] Check Local Storage persistence (reload page)
-- [ ] Test responsive design on different screen sizes
-
-## 📚 API Documentation
-
-### Endpoints Used
-
-- `GET /todos` - Fetch all tasks
-- `POST /todos` - Create a new task
-- `PUT /todos/:id` - Update a task
-- `DELETE /todos/:id` - Delete a task
-
-All endpoints return JSON data following JSONPlaceholder schema.
-
-## 🤝 Contributing
-
-This is a test assignment project. For any questions or suggestions, please contact the project maintainer.
-
-## 📄 License
-
-This project is created for educational and demonstration purposes as part of a technical assessment for Space Scutum.
-
-## 👤 Author
-
-Created as a test assignment for React Developer position at Space Scutum
-
-## 📞 Support
-
-For technical questions or issues:
-1. Check the installation steps above
-2. Ensure all dependencies are installed correctly
-3. Verify Node.js version compatibility
-4. Check browser console for error messages
 
 ---
 
-**Development Date**: October 2025  
-**React Version**: 18.x  
-**Node.js Version**: 22.20 (recommended)
+## ⚙️ Installation and Setup
+
+### 🧾 Prerequisites
+- **Node.js** ≥ 14.0.0 (tested on v22.20)
+- **npm** ≥ 6.0.0
+- **Git**
+
+### 1️⃣ Clone the Repository
+```bash
+git clone <your-repository-url>
+cd space-scutum-todo-challenge
 ```
+
+### 2️⃣ Install Dependencies
+```bash
+npm install
+```
+
+### 3️⃣ Start Development Server
+```bash
+npm start
+```
+Your app will open automatically at [http://localhost:3000](http://localhost:3000)
+
+### 4️⃣ Build for Production (Optional)
+```bash
+npm run build
+```
+An optimized build will be created in the `build/` folder.
+
+---
+
+## 💡 How to Use
+
+### ➕ Adding a Task
+- Type your task in the input field  
+- Press **Enter** or click **Add Task**  
+- Task appears at the top of the list
+
+### ✏️ Editing a Task
+- Click the pencil icon (✏️)  
+- Edit text and click ✓ to save or ✕ to cancel
+
+### ✅ Completing a Task
+- Click the checkbox to toggle status  
+- Completed tasks are strikethrough
+
+### 🗑️ Deleting a Task
+- Click the trash icon  
+- Confirm to remove the task
+
+### 📄 Navigation
+- Use pagination controls below the task list  
+- Navigate pages or jump to first/last page
+
+### 🔁 Additional Actions
+- **Refresh:** Reload data from API (resets local changes)  
+- **Clear All:** Remove all tasks (confirmation required)
+
+---
+
+## ⚙️ Configuration
+
+### Pagination Settings
+```javascript
+const ITEMS_PER_PAGE = 10; // in src/App.js
+```
+
+### API Endpoint
+```javascript
+const API_BASE_URL = 'https://your-api-endpoint.com'; // in src/services/api.js
+```
+
+### Local Storage Key
+```javascript
+const STORAGE_KEY = 'your_custom_key'; // in src/utils/localStorage.js
+```
+
+---
+
+## 🎨 Design Philosophy
+
+- **Gradient Background** — Elegant purple-blue gradient  
+- **Card Layout** — Clean white container with shadows  
+- **Color Coding** — Green for done, red for delete, yellow for edit  
+- **Smooth Transitions** — Animated UI interactions  
+- **Accessibility** — Keyboard-friendly navigation  
+
+---
+
+## 📱 Responsive Design
+
+Tested on:  
+- 📱 Mobile (≥320px)  
+- 💻 Tablets (≥768px)  
+- 🖥️ Desktop (≥1024px)  
+- 🖥️ Ultra-wide (≥1440px)
+
+---
+
+## 🐛 Known Limitations
+- JSONPlaceholder doesn’t persist POST/PUT/DELETE requests  
+- Tasks saved only in browser Local Storage  
+- Clearing browser cache resets all data  
+
+---
+
+## 🧪 Testing Checklist
+- [ ] Add new task  
+- [ ] Edit existing task  
+- [ ] Delete task  
+- [ ] Toggle completion  
+- [ ] Navigate pages  
+- [ ] Refresh API data  
+- [ ] Clear all  
+- [ ] Check Local Storage persistence  
+- [ ] Test responsive design
+
+---
+
+## 📚 API Documentation
+
+| Method | Endpoint | Description |
+|--------|-----------|-------------|
+| GET | `/todos` | Fetch all tasks |
+| POST | `/todos` | Create a new task |
+| PUT | `/todos/:id` | Update a task |
+| DELETE | `/todos/:id` | Delete a task |
+
+---
+
+## 🤝 Contributing
+
+This project was built as a **technical assessment** for **Space Scutum**.  
+Contributions and feedback are always welcome.
+
+---
+
+## 📄 License
+
+Created for **educational and demonstration** purposes only.
+
+---
+
+## 👤 Author
+
+Developed as a test assignment for the **React Developer** position at **Space Scutum**.
+
+---
+
+## 📞 Support
+
+If you experience issues:
+1. Check installation steps  
+2. Verify dependency versions  
+3. Ensure Node.js ≥ 14  
+4. Check browser console for errors  
+
+---
+
+**🗓️ Development Date:** October 2025  
+**⚛️ React Version:** 18.x  
+**🟢 Node.js Version:** 22.20 (recommended)
